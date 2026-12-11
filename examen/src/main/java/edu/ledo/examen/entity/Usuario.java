@@ -21,9 +21,39 @@ public class Usuario {
 
     private String nombre;
 
-    @OneToMany(mappedBy = "usuario")
+    @OneToMany (mappedBy = "usuarios")
     private List<Prestamo> listaPrestamo= new ArrayList<>();
 
+    public Usuario(String nombre, List<Prestamo> listaPrestamo) {
+        this.nombre = nombre;
+        this.listaPrestamo = listaPrestamo;
+    }
 
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public List<Prestamo> getListaPrestamo() {
+        return listaPrestamo;
+    }
+
+    public void setListaPrestamo(List<Prestamo> listaPrestamo) {
+        this.listaPrestamo = listaPrestamo;
+    }
+
+
+    
 
 }
