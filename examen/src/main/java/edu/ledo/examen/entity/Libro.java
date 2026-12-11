@@ -26,6 +26,11 @@ public class Libro {
     @OneToMany (mappedBy = "libros")
     private List<Prestamo> listaPrestamo= new ArrayList<>();
 
+
+
+    public Libro() {
+    }
+
     public Libro(String titulo, List<Prestamo> listaPrestamo) {
         this.titulo = titulo;
         this.listaPrestamo = listaPrestamo;

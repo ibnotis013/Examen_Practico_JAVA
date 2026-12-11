@@ -31,7 +31,10 @@ public class Prestamo {
 
     private Integer dias;
 
+    
 
+    public Prestamo() {
+    }
 
     public Prestamo(LocalDate fecha, Integer dias, Usuario usuarios, Libro libros) {
         this.fecha = fecha;

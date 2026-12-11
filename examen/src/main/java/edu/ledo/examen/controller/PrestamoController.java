@@ -15,6 +15,9 @@ import edu.ledo.examen.services.IPrestamoService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+
 
 
 @RestController
@@ -25,15 +28,20 @@ public class PrestamoController {
     @Autowired IPrestamoService prestamoserv;
 
     @GetMapping("/")
-    public ResponseEntity<List<PrestamoResponseDTO>> listarPrestamos() {
+    public ResponseEntity<List<PrestamoResponseDTO>> listaPrestamos() {
         return ResponseEntity.ok(prestamoserv.listarPrestamos());
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity buscarPrestamoPorid(@PathVariable Long id) {
-        return new String();
+    public ResponseEntity<PrestamoResponseDTO> buscarPrestamoPorid(@PathVariable Long id) {
+        return null;
     }
     
+    @PutMapping("/{id}")
+    public ResponseEntity<PrestamoResponseDTO> putMethodName(@PathVariable Long id) {
+        
+        return null;
+    }
     
 
 

@@ -30,6 +30,25 @@ public class PrestamoServiceImpl implements IPrestamoService{
             return prestamodto;
     }
 
+    @Override
+    public List<PrestamoResponseDTO> buscarPrestamoPorId(Long id) {
+        
+
+
+
+        return null;
+    }
+
+    @Override
+    public PrestamoResponseDTO actualizarPrestamoPorId(Long id) {
+       return null;
+    }
+
+    @Override
+    public void borrarPrestamoPorId(Long id) {
+      
+    }
+
         
 
 }
