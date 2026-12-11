@@ -9,7 +9,7 @@ import java.util.List;
 
 
 public interface IPrestamoRepository extends JpaRepository<Prestamo,Long>{
-    public List<Prestamo> encontrarPrestamoUsuarioId(Usuario id);
+    //public List<Prestamo> encontrarPrestamoUsuarioId(Usuario id);
 
 
 }
