@@ -12,5 +12,6 @@ public class PrestamoServiceImpl implements IPrestamoService{
     @Autowired
     private IPrestamoRepository prestamorepo;
 
+        
 
 }

@@ -7,7 +7,10 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import edu.ledo.examen.dtos.PrestamoResponseDTO;
 import edu.ledo.examen.entity.Prestamo;
+import edu.ledo.examen.repository.IPrestamoRepository;
+import edu.ledo.examen.services.IPrestamoService;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -18,8 +21,10 @@ import org.springframework.web.bind.annotation.RequestParam;
 
 public class PrestamoController {
 
+    @Autowired IPrestamoService prestamoserv;
+
     @GetMapping("/")
-    public ResponseEntity<List<Prestamo>> listarPrestamos() {
+    public ResponseEntity<List<PrestamoResponseDTO>> listarPrestamos() {
         return null;
     }
     
